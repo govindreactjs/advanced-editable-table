@@ -1,40 +1,9 @@
-// import React from 'react';
-// import { List } from 'react-window';
-// import { useSelector } from 'react-redux';
-// import TableRowEditable from './TableRowEditable';
-// import TableToolbar from './TableToolbar';
-
-// const EditableTable = () => {
-//  const rows = useSelector(state => state.table.rows) || [];
-
-
-//   return (
-//     <>
-//       <TableToolbar />
-//       <List
-//         height={600}
-//         itemCount={rows.length}
-//         itemSize={50}
-//         width={'100%'}
-//       >
-//         {({ index, style }) => (
-//           <div style={style}>
-//             <TableRowEditable row={rows[index]} />
-//           </div>
-//         )}
-//       </List>
-//     </>
-//   );
-// };
-
-// export default EditableTable;
-
 import React from 'react';
 import { List } from 'react-window';
 import { useSelector } from 'react-redux';
-import TableRowEditable from './TableRowEditable';
+import TableRowEditable from './EditableRow';
 import TableToolbar from './TableToolbar';
-import PaginationControls from './PaginationControl';
+import PaginationControls from './PaginationComponent';
 
 const EditableTable = () => {
   const rowsFromState = useSelector(state => state.table.rows);
